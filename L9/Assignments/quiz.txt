@@ -1,0 +1,3 @@
+2 + 5 = ?|7
+Capital of Italy?|Rome
+Python file extension?|.py
