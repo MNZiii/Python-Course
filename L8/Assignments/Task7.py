@@ -1,4 +1,5 @@
 from datetime import datetime, date, timedelta
+import time
 
 try:
     username = input("Username: ")
@@ -10,7 +11,6 @@ try:
         activation_text, "%Y-%m-%d"
     ).date()
 
-    current_datetime = datetime.now()
     today = date.today()
 
     expiration_date = activation_date + timedelta(days=duration)
@@ -26,6 +26,12 @@ try:
         status = "Expiring Soon"
     else:
         status = "Active"
+
+    print("Preparing final report...")
+
+    for i in range(3, 0, -1):
+        print(i)
+        time.sleep(1)
 
     print("===== Subscription Management =====")
     print("Username:", username)
